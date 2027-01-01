@@ -1,5 +1,7 @@
 # 3D Energy House
 
+![Vorschau der Karte mit Beispieldaten](docs/preview.png)
+
 Drehbare 3D-Darstellung eines Einfamilienhauses für Home Assistant, mit Etagen, Dachform, Raumtemperaturen, Luftfeuchtigkeit, Außentemperatur, Temperaturschwankung, Rückblick, offenen Fenstern, Sonnenstand, Energiefluss, Garten und Himmel nach Tageszeit.
 
 ## Funktionen
