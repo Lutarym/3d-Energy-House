@@ -1,4 +1,4 @@
-# 3D Energy House
+# 3D Energy House by Lutarym
 
 ![Vorschau der Karte mit Beispieldaten](docs/preview.png)
 

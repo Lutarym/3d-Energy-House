@@ -1,5 +1,5 @@
 /*
- * 3D Energy House
+ * 3D Energy House by Lutarym
  * Lovelace-Karte für Home Assistant: drehbares 3D-Haus mit Etagen und Dachform,
  * Temperatur, Luftfeuchtigkeit, Außentemperatur, Schwankung, Rückblick,
  * offenen Fenstern, Sonnenstand, Energiefluss, fünf Darstellungen und Garten.
@@ -1639,7 +1639,7 @@ class House3DCard extends HTMLElement {
       })
       .catch((e) => {
         if (this._prefsLoading === key) this._prefsLoading = null;
-        console.warn('3D Energy House: gespeicherte Einstellungen nicht lesbar', e);
+        console.warn('3D Energy House by Lutarym: gespeicherte Einstellungen nicht lesbar', e);
       });
   }
 
@@ -1715,7 +1715,7 @@ class House3DCard extends HTMLElement {
       this._prefsTimer = null;
       Promise.resolve()
         .then(() => h.callWS({ type: 'frontend/set_user_data', key: key, value: p }))
-        .catch((e) => console.warn('3D Energy House: Einstellungen nicht gespeichert', e));
+        .catch((e) => console.warn('3D Energy House by Lutarym: Einstellungen nicht gespeichert', e));
     }, 500);
   }
 
@@ -5198,7 +5198,7 @@ class House3DCardEditor extends HTMLElement {
       <div style="display:flex;flex-direction:column;gap:18px;padding:8px 0;">
 
         <div style="display:flex;align-items:center;gap:8px;font-size:11px;color:var(--secondary-text-color);">
-          <span style="background:#2f6bff;color:#fff;border-radius:4px;padding:2px 7px;font-weight:600;">3D Energy House ${VERSION}</span>
+          <span style="background:#2f6bff;color:#fff;border-radius:4px;padding:2px 7px;font-weight:600;">3D Energy House by Lutarym ${VERSION}</span>
           <span>Steht hier eine ältere Nummer, lädt der Browser noch die alte Datei.</span>
         </div>
 
@@ -6977,7 +6977,7 @@ class House3DCardEditor extends HTMLElement {
 (function register() {
   const existing = window.customElements.get(CARD_TAG);
   if (existing) {
-    console.warn('3D Energy House ' + VERSION + ' wurde nicht geladen, weil bereits Version ' +
+    console.warn('3D Energy House by Lutarym ' + VERSION + ' wurde nicht geladen, weil bereits Version ' +
       (existing.VERSION || 'unbekannt') + ' aktiv ist. Bitte die doppelte Einbindung entfernen.');
     return;
   }
@@ -6988,7 +6988,7 @@ class House3DCardEditor extends HTMLElement {
   if (!window.customCards.some((c) => c.type === CARD_TAG)) {
     window.customCards.push({
       type: CARD_TAG,
-      name: '3D Energy House',
+      name: '3D Energy House by Lutarym',
       description: 'Drehbares 3D-Haus mit Etagen, Temperatur, Luftfeuchtigkeit, Außentemperatur und Schwankung',
       preview: false,
       documentationURL: 'https://github.com/Lutarym/3d-Energy-House'
