@@ -37,7 +37,7 @@ Drehbare 3D-Darstellung eines Einfamilienhauses für Home Assistant, mit Etagen,
 
 ## Manuelle Installation
 
-1. `house-3d-card.js` nach `/config/www/` kopieren
+1. `house-3d-card.js` und `three.module.min.js` nach `/config/www/` kopieren
 2. Bei den Dashboard-Ressourcen `/local/house-3d-card.js` mit dem Typ JavaScript-Modul eintragen
 3. Home Assistant im Browser neu laden
 
@@ -371,7 +371,7 @@ Zahlen erscheinen im Format deiner Spracheinstellung in Home Assistant.
 
 ## Technische Hinweise
 
-- Three.js 0.160.0 wird zur Laufzeit von `unpkg.com` geladen, ersatzweise von `cdn.jsdelivr.net`. Ohne Internetzugang im Browser erscheint eine Fehlermeldung in der Karte.
+- Three.js 0.160.0 (MIT-Lizenz) liegt als `three.module.min.js` neben der Karte und funktioniert ohne Internet. Bei Installation von Hand beide Dateien in denselben Ordner kopieren. Fehlt die Datei, wird Three.js von `unpkg.com` geladen, ersatzweise von `cdn.jsdelivr.net`.
 - Die Einstellungen im Menü speichert die Karte in den Benutzerdaten von Home Assistant über `frontend/set_user_data`, unter dem Schlüssel `house_3d_card`, bei einer Karte mit Titel `house_3d_card:Titel`.
 - Gezeichnet wird nur, wenn sich etwas ändert. Ausnahmen sind die Dauerdrehung, ein laufender Energiefluss und die Scanebene im Hologramm, diese mit etwa 25 Bildern pro Sekunde. Alles davon pausiert außerhalb des sichtbaren Bereichs.
 - Puppenhaus und Säulen berechnen Schatten, auch von Hecke und Bäumen. Auf sehr schwachen Geräten sind Wärmebild, Hologramm oder Klassisch sparsamer.
@@ -382,4 +382,4 @@ Zahlen erscheinen im Format deiner Spracheinstellung in Home Assistant.
 
 ## Lizenz
 
-MIT
+GNU General Public License v3.0 (GPL-3.0), siehe [LICENSE](LICENSE). Three.js steht unter der MIT-Lizenz.
